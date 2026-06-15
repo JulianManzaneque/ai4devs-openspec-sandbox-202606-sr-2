@@ -37,4 +37,8 @@
 
 ### 2. Observaciones de la exploración
 
-Todavia no tengo mucho que decir. No he terminado de entender bien el ejercicio ya que el prompt lo hemos lanzado antes (o eso he entendido) y después de instalar OpenSpec simplemente ha sido ver que ha creado la estructura de carpetas.
+### 2. Observaciones de la exploración
+
+1. **Desconexión temporal del flujo:** Lo que más me ha llamado la atención es la contradicción en el orden del ejercicio. Hemos lanzado el prompt de la Parte A de forma tradicional antes de tener OpenSpec. Al instalar el framework después en la Parte B, simplemente he visto cómo se creaba una estructura de carpetas vacía, pero me he quedado con la sensación de no haber visto el beneficio real ni cómo se aplica esto en el día a día.
+2. **Estado actual del entorno:** Al inspeccionar el sandbox con comandos como `openspec status` o revisar las carpetas, veo que todo está limpio y en blanco. Entiendo que la estructura está ahí para ordenar el contexto y las tareas, pero al estar vacío, todavía no tengo una opinión clara de su utilidad real. 
+3. **Expectativa para la sesión en directo:** Mi conclusión honesta tras explorar el sandbox es que es difícil valorar la herramienta sin haberla visto funcionar con un proyecto real. Me quedo con la duda de cómo se conecta el prompt que hicimos al principio con esta estructura de archivos, algo que espero terminar de entender y ver en funcionamiento durante las clases síncronas.
